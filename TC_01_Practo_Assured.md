@@ -47,6 +47,12 @@ Clicking **Practo Assured** opens a new tab at `assured.practo.com`, which fails
 - **Subtext:** `If this domain is yours, head to the Domains page in your Wix Dashboard.` / `Dreaming of your own domain? Claim one now on Wix.`
 - **CTA Displayed:** `Get a Domain`
 
+
+
+https://github.com/user-attachments/assets/04035479-eefb-42db-8867-3c549afff1ad
+
+
+
 ---
 
 ## Defect Details
